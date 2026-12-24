@@ -1,7 +1,7 @@
 export const greetings = {
   en: "Hello",
   fr: "Bonjour",
-  es: "Hola",
+  ja: "こんにちは",
 };
 
 export function greet(language, name) {
