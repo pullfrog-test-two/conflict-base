@@ -1,6 +1,7 @@
 export const greetings = {
   en: "Hello",
   fr: "Bonjour",
+  sv: "Hej",
   es: "Hola",
 };
 
