@@ -13,3 +13,4 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: npm test
+      - run: node --check src/greetings.js
