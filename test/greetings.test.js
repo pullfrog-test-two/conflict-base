@@ -9,3 +9,7 @@ test("greets in English", () => {
 test("greets in French", () => {
   assert.equal(greet("fr", "Ada"), "Bonjour, Ada!");
 });
+
+test("greets in French", () => {
+  assert.equal(greet("fr", "Ada"), "Bonjour, Ada!");
+});
