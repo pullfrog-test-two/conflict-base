@@ -1,0 +1,7 @@
+name: direct-without-my43nrxl
+on: workflow_dispatch
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo my43nrxl
